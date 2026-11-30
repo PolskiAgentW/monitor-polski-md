@@ -50,7 +50,7 @@ obwieszczenia 239, komunikaty 137, zarządzenia 84, pozostałe 32.
 ## Stan
 
 <!-- stats:start -->
-Stan na 2026-11-29 13:51 UTC (liczone z `index.csv`, aktualizowane automatycznie).
+Stan na 2026-11-30 16:17 UTC (liczone z `index.csv`, aktualizowane automatycznie).
 
 | rok | aktów w indeksie | przekonwertowanych | błędów |
 |---|---:|---:|---:|
@@ -68,13 +68,13 @@ Stan na 2026-11-29 13:51 UTC (liczone z `index.csv`, aktualizowane automatycznie
 | 2023 | 1482 | 1482 | 0 |
 | 2024 | 1112 | 1112 | 0 |
 | 2025 | 1317 | 1317 | 0 |
-| 2026 | 1182 | 1182 | 0 |
+| 2026 | 1187 | 1187 | 0 |
 
-Akty ze stronami bez warstwy tekstowej (skany, grafiki): 427, razem 14325 z 99447 stron. Tekst z OCR (oznaczony) ma 12694 z nich w 416 aktach; treści pozostałych brak.
+Akty ze stronami bez warstwy tekstowej (skany, grafiki): 427, razem 14325 z 99485 stron. Tekst z OCR (oznaczony) ma 12694 z nich w 416 aktach; treści pozostałych brak.
 Akty ze stronami z dużymi obrazami (wzory, rysunki; ich treści brak): 571.
 
-Rodzaje aktów: Postanowienie 7194, Obwieszczenie 4116, Uchwała 2785, Komunikat 2082, Zarządzenie 1276, Oświadczenie rządowe 330, Umowa międzynarodowa 310, Ogłoszenie 241, Orzeczenie 19, Porozumienie 9, Protokół 8, Apel 4, Stanowisko 3, Rezolucja 3, Informacja 1, Traktat 1, Opinia 1, Oświadczenie 1.
-Wersje konwertera: eli2md 0.6.25 (8174), eli2md 0.6.25.2 (4459), eli2md 0.6.56 (2999), eli2md 0.6.25.1 (1452), eli2md 0.6.73 (1202), eli2md 0.6.60 (65), eli2md 0.6.67 (14), eli2md 0.6.57 (12), eli2md 0.6.61 (7).
+Rodzaje aktów: Postanowienie 7194, Obwieszczenie 4118, Uchwała 2787, Komunikat 2083, Zarządzenie 1276, Oświadczenie rządowe 330, Umowa międzynarodowa 310, Ogłoszenie 241, Orzeczenie 19, Porozumienie 9, Protokół 8, Apel 4, Stanowisko 3, Rezolucja 3, Informacja 1, Traktat 1, Opinia 1, Oświadczenie 1.
+Wersje konwertera: eli2md 0.6.25 (8174), eli2md 0.6.25.2 (4459), eli2md 0.6.56 (2999), eli2md 0.6.25.1 (1452), eli2md 0.6.73 (1207), eli2md 0.6.60 (65), eli2md 0.6.67 (14), eli2md 0.6.57 (12), eli2md 0.6.61 (7).
 <!-- stats:end -->
 
 ## Teksty jednolite
